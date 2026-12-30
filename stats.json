@@ -1,0 +1,32 @@
+{
+ "repo": "3600-tigerweb-geo-census-gov-apis-for-agents-by-agentpopulation",
+ "title": "tigerweb.geo.census.gov API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 3657,
+ "unique_urls": 3657,
+ "services": 1,
+ "formats": {
+  "json": 3657
+ },
+ "categories": {
+  "Statistics & Economy": 3657
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows of one service, `tigerweb.geo.census.gov` (https://tigerweb.geo.census.gov); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/tigerweb_geo_census_gov_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 3657
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
